@@ -2,6 +2,9 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0b1a,50:5b21b6,100:06b6d4&height=220&section=header&text=SUB%20SCANNER&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=NEO%20EDIT%20%E2%80%A2%20Real%20Xray%20Exit-IP%20Verifier%20for%20Windows&descAlignY=60&descSize=16&animation=fadeIn" alt="Sub Scanner Neo Edit Banner"/>
 
+<img width="1203" height="717" alt="image" src="https://github.com/user-attachments/assets/3a530399-6b85-4359-87f2-b877d74a802e" />
+
+
 <a href="https://github.com/NeoTenet/Sub-Scanner-Neo-Edit/releases">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=2800&pause=900&color=A855F7&center=true&vCenter=true&width=680&lines=Real+Xray-Core+Tunnel+Verification+%E2%9A%A1;Accurate+Exit-IP+%26+Country+Detection+%F0%9F%8C%8D;Zero+Duplicates+%E2%80%A2+Original+Configs+Preserved+%F0%9F%94%92;Built+for+Windows+10+%26+11+by+NeoTenet+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
